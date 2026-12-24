@@ -1,0 +1,4 @@
+-r requirements-notebook.txt
+torchvision==0.29.2
+rfdetr==1.14.0
+ultralytics==8.4.255
